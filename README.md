@@ -64,8 +64,9 @@ portal-academico/
 O projeto utiliza a convenção MAJOR.MINOR.PATCH como referência para organizar sua evolução. A série 0.x indica um projeto ainda em desenvolvimento inicial. A versão 0.1.2 é a identificação adotada para o estágio atual; as versões anteriores descritas no histórico correspondem a etapas locais de aprendizado.
 
 ## Autor
+Projeto pessoal desenvolvido por Pedro Lucas, estudante de Sistemas de Informação da UNDB, com o objetivo de aplicar conhecimentos de desenvolvimento front-end.
 
-Pedro Lucas — estudante de Sistemas de Informação e interessado em desenvolvimento front-end.
+Este projeto é independente, possui finalidade educacional e não tem vínculo oficial com os sistemas acadêmicos da instituição.
 
 ## Licença
 
