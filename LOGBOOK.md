@@ -26,6 +26,16 @@ Diário de desenvolvimento e aprendizagem. Registra o que foi estudado, aplicado
 - **Pendências:** corrigir a estrutura geral do HTML, os fechamentos de elementos e a posição dos separadores; aprimorar a hierarquia dos títulos.
 - **Próximo passo:** continuar o curso e aplicar os conceitos no portal.
 
+## 2026-12-24 — Imagens, otimização e caminhos relativos (0.2.0)
+
+- **Estudo:** formatos de imagem, redimensionamento, direitos autorais e experiência do usuário.
+- **Aplicação:** inclusão de fotografia ilustrativa de biblioteca, adaptada com IA a partir de uma imagem do Pexels, com os estudantes fictícios e texto alternativo.
+- **Dificuldade:** a imagem não aparecia devido ao nome do arquivo e caminho relativo.
+- **Solução:** ajuste do caminho, teste local e normalização do nome `biblioteca.webp` para publicação.
+- **Aprendizado:** diferenciar tamanho de exibição e peso do arquivo, usar `src` e `alt`, verificar a licença e documentar créditos.
+- **Resultado:** versão WebP de 1000 × 750 pixels e cerca de 157 KB.
+- **Pendências:** revisar a estrutura HTML e continuar as aulas.
+
 ## Modelo para novos registros
 
 Copie este modelo sempre que fizer uma sessão relevante de desenvolvimento:

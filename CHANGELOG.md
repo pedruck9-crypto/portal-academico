@@ -13,6 +13,23 @@ O histórico inicial foi reconstituído a partir das etapas locais de aprendizad
 - Revisar o link ilustrativo.
 - Iniciar a separação entre conteúdo HTML e estilos CSS.
 
+## [0.2.0] — 2026-12-24
+
+### Adicionado
+
+- Fotografia ilustrativa de biblioteca em `imagens/biblioteca.webp`, com texto alternativo.
+- Quebra de linha e emojis no parágrafo de despedida.
+- Créditos e licença da fotografia no README.
+
+### Alterado
+
+- Otimização da imagem editada para WebP (1000 × 750 pixels, cerca de 157 KB).
+- Normalização do nome do arquivo, evitando a extensão duplicada.
+
+### Problemas conhecidos
+
+- Permanecem os problemas estruturais de fechamento de elementos e conteúdo fora de `body`.
+
 ## [0.1.2] — 2026-12-20
 
 ### Adicionado

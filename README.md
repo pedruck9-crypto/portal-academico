@@ -1,6 +1,6 @@
 # Portal Acadêmico Personalizado
 
-**Versão atual:** 0.1.2 — desenvolvimento inicial
+**Versão atual:** 0.2.0 — desenvolvimento inicial
 
 Projeto pessoal e educacional de front-end, desenvolvido durante as férias da graduação em Sistemas de Informação, para aplicar os conhecimentos adquiridos no curso de HTML5 e CSS3 do Curso em Vídeo.
 
@@ -14,12 +14,13 @@ O objetivo é construir gradualmente um portal de organização acadêmica, prat
 - Lista estática de disciplinas com suas descrições.
 - Identificação dos semestres 2026.2 e 2027.1.
 - Separadores temáticos e cores aplicadas aos textos.
+- Fotografia ilustrativa de biblioteca com texto alternativo e formato WebP.
 
 O protótipo ainda não possui autenticação, consulta real de notas, banco de dados ou funcionalidades dinâmicas.
 
-## Evolução local — imagens (24/12/2026)
+## Evolução — imagens (24/12/2026)
 
-Durante o estudo de imagens no módulo 1 do Curso em Vídeo, foi adicionada uma fotografia de biblioteca ao Portal Acadêmico na versão local do projeto.
+Durante o estudo de imagens no módulo 1 do Curso em Vídeo, foi adicionada uma fotografia de biblioteca ao Portal Acadêmico no projeto.
 
 - Inserção de imagem por meio da tag `img` e dos atributos `src` e `alt`.
 - Organização do recurso em `imagens/biblioteca.webp`, com caminho relativo ao `index.html`.
@@ -27,7 +28,7 @@ Durante o estudo de imagens no módulo 1 do Curso em Vídeo, foi adicionada uma 
 - Conversão e otimização da imagem editada: WebP, 1000 × 750 pixels, aproximadamente 157 KB (redução de cerca de 94% em relação ao PNG editado de 2,66 MB).
 - Aplicação de conceitos de acessibilidade, desempenho e experiência do usuário.
 
-**Situação:** a imagem foi testada na versão local; a publicação da imagem e do HTML atualizado neste repositório ainda está pendente. A versão publicada continua identificada como 0.1.2.
+**Situação:** imagem testada localmente e incluída no repositório na versão 0.2.0.
 
 ### Créditos da imagem
 
@@ -58,6 +59,8 @@ Abra a pasta e execute o arquivo `index.html` diretamente no navegador. Não há
 ```text
 portal-academico/
 ├── index.html
+├── imagens/
+│   └── biblioteca.webp
 ├── README.md
 ├── CHANGELOG.md
 ├── LOGBOOK.md
@@ -69,7 +72,6 @@ portal-academico/
 
 ## Próximas etapas
 
-- [ ] Publicar o HTML atualizado e o arquivo `imagens/biblioteca.webp` no repositório.
 - [ ] Corrigir conteúdo localizado fora de `body` e `html`.
 - [ ] Corrigir a ordem de fechamento de `p` e `s`.
 - [ ] Melhorar a hierarquia dos títulos e o uso semântico de HTML.
@@ -81,7 +83,7 @@ portal-academico/
 
 ## Versionamento
 
-O projeto utiliza a convenção MAJOR.MINOR.PATCH como referência para organizar sua evolução. A série 0.x indica um projeto ainda em desenvolvimento inicial. A versão 0.1.2 é a identificação adotada para o estágio atual; as versões anteriores descritas no histórico correspondem a etapas locais de aprendizado.
+O projeto utiliza a convenção MAJOR.MINOR.PATCH como referência para organizar sua evolução. A série 0.x indica um projeto ainda em desenvolvimento inicial. A versão 0.2.0 é a identificação adotada para o estágio atual; a versão 0.1.2 corresponde à primeira etapa documentada no repositório, e 0.1.0 a uma etapa local anterior.
 
 ## Autor
 Projeto pessoal desenvolvido por Pedro Lucas, estudante de Sistemas de Informação da UNDB, com o objetivo de aplicar conhecimentos de desenvolvimento front-end.
